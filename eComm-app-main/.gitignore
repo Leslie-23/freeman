@@ -1,3 +1,86 @@
-node_modules
-.env
+# ===============================
+# Dependencies (ALL levels)
+# ===============================
+node_modules/
+**/node_modules/
 
+# ===============================
+# Environment Variables
+# ===============================
+.env
+.env.*
+
+# ===============================
+# Build Outputs
+# ===============================
+dist/
+build/
+out/
+coverage/
+**/dist/
+**/build/
+
+# ===============================
+# Logs
+# ===============================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# ===============================
+# Runtime / Temp
+# ===============================
+.tmp/
+temp/
+.cache/
+.eslintcache
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Editor / IDE
+# ===============================
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# ===============================
+# Testing
+# ===============================
+__tests__/coverage/
+cypress/videos/
+cypress/screenshots/
+
+# ===============================
+# Package Managers
+# ===============================
+.pnpm-store/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# ===============================
+# Framework Specific
+# ===============================
+.next/
+.nuxt/
+.svelte-kit/
+
+# ===============================
+# Misc
+# ===============================
+*.pid
+*.seed
+*.pid.lock
